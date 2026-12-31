@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>UG 站前南陽｜營運行事曆</title>
+<style>html,body,iframe{width:100%;height:100%;margin:0;border:0;display:block}body{background:#f3f5f0}</style>
+<iframe title="門市日報與共填行事曆" allow="clipboard-write"></iframe>
+<script>
+const frame=document.querySelector('iframe')
+function show(){frame.src='https://ug-nanyang-daily.astralhobby11.chatgpt.site/'+(location.hash==='#board'?'#board':'#calendar')}
+window.addEventListener('hashchange',show)
+show()
+</script>
+</html>
